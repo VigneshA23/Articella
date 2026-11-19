@@ -1,0 +1,7 @@
+{
+  "name": "articella",
+  "private": true,
+  "scripts": {
+    "dev": "npx --yes http-server dist -p 8001 -c-1"
+  }
+}
