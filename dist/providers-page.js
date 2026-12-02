@@ -34,7 +34,19 @@
       lead: 'A nurse practitioner with experience spanning hospital and critical care settings and an interest in wellness.',
       areas: ['Patient education', 'Wellness support'],
       facts: [['Experience', 'Nearly 10 years'], ['Background', 'Hospital · Critical care · Wellness']],
-      more: ['Master’s degree from the University of Texas at Arlington. Experience in hospital, critical care and aesthetic settings.', 'Visit types and scheduling availability are confirmed with the practice.'] }
+      more: ['Master’s degree from the University of Texas at Arlington. Experience in hospital, critical care and aesthetic settings.', 'Visit types and scheduling availability are confirmed with the practice.'] },
+    { id: 'doctor-chaitanya-ravi', img: 'assets/placeholder-portrait.svg', pos: '50% 25%', name: 'Dr. Chaitanya Ravi', cred: 'MD', title: 'Physician',
+      blurb: 'Profile coming soon',
+      lead: 'A full profile for Dr. Chaitanya Ravi will be added here. This is a placeholder for now.',
+      areas: ['To be confirmed'],
+      facts: [['Profile', 'Coming soon'], ['Details', 'Confirmed with the practice']],
+      more: ['Background, credentials and areas of focus will be added here before launch.'] },
+    { id: 'nurse-practitioner-nivi', img: 'assets/placeholder-portrait.svg', pos: '50% 25%', name: 'Nivi', cred: 'NP', title: 'Nurse Practitioner',
+      blurb: 'Profile coming soon',
+      lead: 'A full profile for Nivi, nurse practitioner, will be added here. This is a placeholder for now.',
+      areas: ['To be confirmed'],
+      facts: [['Profile', 'Coming soon'], ['Details', 'Confirmed with the practice']],
+      more: ['Background and areas of focus will be added here before launch.'] }
   ];
 
   const card = (p, i) => `<li class="pv-card" role="group" aria-roledescription="slide"><button type="button" data-pv-open="${i}" aria-haspopup="dialog" aria-label="View profile: ${p.name}">

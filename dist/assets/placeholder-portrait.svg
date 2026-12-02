@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Placeholder portrait">
+  <defs>
+    <linearGradient id="phbg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#eaedf5"/>
+      <stop offset="1" stop-color="#d8dce8"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#phbg)"/>
+  <g fill="#9ba7c9">
+    <circle cx="200" cy="160" r="60"/>
+    <path d="M98 344c0-56 46-94 102-94s102 38 102 94v10H98z"/>
+  </g>
+</svg>
