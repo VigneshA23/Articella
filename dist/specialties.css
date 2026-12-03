@@ -1,5 +1,21 @@
 /* Specialties page — scoped to .spec-page. Uses the site's navy / Platypi design tokens. */
 .spec-page{background:#fbfbfc}
+
+/* Specialty detail pages wear the Articella brand navy, not the primary-care blue-teal accent.
+   Scoped to .service-page--brand so the six primary-care service pages are untouched. */
+.service-page--journey.service-page--brand{--dz-royal:#00008B;--dz-teal:#00008B;--dz-navy:#0b1a5e;--dz-cream:#eef0fb;--dz-mist:#f5f6fd}
+.service-page--brand{--accent:#00008B;--light:#eaecf8}
+.service-page--journey.service-page--brand .dz-card-icon,.service-page--journey.service-page--brand .dz-sign-mark,.service-page--journey.service-page--brand .dz-node{background:#eaecf8}
+.service-page--journey.service-page--brand .dz-node{box-shadow:0 0 0 7px #eaecf8;border-color:#c3c7ec}
+.service-page--journey.service-page--brand .dz-card:hover,.service-page--journey.service-page--brand .dz-sign:hover{border-color:#c3c7ec}
+.service-page--journey.service-page--brand .dz-stage:last-child::before{box-shadow:0 0 0 5px #00008b26}
+.service-page--journey.service-page--brand .dz-stage:not(:last-child)::after,.service-page--journey.service-page--brand .dz-stage:last-child::after{background:linear-gradient(90deg,#00008B,#c3c7ec)}
+
+/* Specialties nav dropdown icons — same badge treatment as the Services menu */
+.nav .specialties-menu a{align-items:center;gap:.85rem}
+.specialties-menu .service-menu-icon{flex-shrink:0;width:38px;height:38px;border-radius:12px;background:#e8ebf4;color:#264096;display:grid;place-items:center;transition:background .22s,color .22s,transform .22s}
+.specialties-menu .service-menu-icon svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.nav .specialties-menu a:hover .service-menu-icon,.nav .specialties-menu a:focus-visible .service-menu-icon{background:#00008B;color:#fff!important;transform:scale(1.06)}
 .spec-hero{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:clamp(2rem,5vw,4.5rem);padding:clamp(70px,8vw,120px) max(4%,calc((100vw - 1320px)/2)) clamp(50px,6vw,80px);background:linear-gradient(115deg,#eaedf5,#f7f8fa);border-bottom:1px solid #d5daea}
 .spec-hero-copy h1{font-size:clamp(2.8rem,4.6vw,4.9rem);margin-bottom:1.3rem}
 .spec-hero-copy h1 em{color:#233f9b;font-style:italic}
