@@ -94,3 +94,76 @@
 
 @media(max-width:1000px){.ins-layout:has(.ins-recent){grid-template-columns:1fr}.ins-recent{border-left:0;padding-left:0}.ins-featured-card{grid-template-columns:1fr}.ins-featured-img{min-height:0;aspect-ratio:16/9}}
 @media(max-width:720px){.ins-hero{grid-template-columns:1fr}.ins-hero-img{aspect-ratio:3/2}.ins-toolbar{flex-direction:column;align-items:stretch}.ins-filters{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px}.ins-filters button{flex:none}.ins-search{width:100%}.ins-cta-actions{width:100%}.ins-cta .button{width:100%}}
+
+/* Article page (#/insights/<slug>). Reuses the hero, meta, recent list and CTA above. */
+.ins-back{display:inline-flex;align-items:center;gap:8px;margin-bottom:22px;color:var(--ib);font-weight:700;font-size:.85rem;text-decoration:none}
+.ins-back svg{width:18px;height:18px;transition:transform .25s}
+.ins-back:hover svg{transform:translateX(-4px)}
+.ins-article .ins-hero-copy .ins-meta{margin-bottom:18px}
+/* The arch pattern is sized as a percentage of the copy column, and each page's title wraps differently, so size it from the listing's own column height instead:
+   2 title lines at the listing's title size + its kicker, deck and spacing (104.4px). That keeps the arches the same size as the Insights page at every width. */
+.ins-article{--ins-lh:calc(2.3 * clamp(2.3rem,4.6vw,3.9rem) + 104.4px)}
+.ins-article .ins-pattern{height:calc(2.75 * var(--ins-lh))}
+@media(max-width:720px){.ins-article .ins-pattern{top:calc(var(--ins-lh) / 2 + 62px)}}
+
+.ins-art-layout{width:min(1240px,92%);margin-inline:auto;display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:clamp(32px,5vw,64px);padding-top:clamp(24px,4vw,48px);align-items:start}
+.ins-art-body{max-width:840px}
+.ins-art-body h2{font-size:clamp(1.5rem,2.4vw,2rem);margin:0 0 20px}
+.ins-art-body>div+div{margin-top:clamp(40px,6vw,64px)}
+.ins-art-body p{margin:0 0 18px;color:var(--im);font-size:1.05rem;line-height:1.75}
+.ins-art-body p a{color:var(--ib);font-weight:700;text-underline-offset:3px}
+.ins-art-body p.ins-art-lead{font:500 clamp(1.25rem,2vw,1.55rem)/1.4 'Platypi',Georgia,serif;letter-spacing:-.02em;color:var(--ik);margin-bottom:22px}
+.ins-art-body p.ins-art-close{margin:28px 0 0;padding-top:24px;border-top:1px solid var(--il);font:500 clamp(1.25rem,2vw,1.55rem)/1.4 'Platypi',Georgia,serif;letter-spacing:-.02em;color:var(--ib)}
+
+.ins-plans{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px}
+.ins-plans li{display:flex;flex-direction:column;gap:4px;padding:20px;background:#fff;border:1px solid var(--il);border-radius:6px;transition:box-shadow .3s,transform .3s}
+.ins-plans li:hover{box-shadow:0 12px 28px #00008b14;transform:translateY(-2px)}
+.ins-plan-logo{display:flex;align-items:center;height:48px;margin-bottom:12px}
+.ins-plan-logo img{max-width:132px;max-height:44px;width:auto;height:auto;object-fit:contain;object-position:left center;display:block}
+.ins-plans b{font-size:.95rem;font-weight:700;color:var(--ik);line-height:1.3}
+.ins-plans small{color:var(--im);font-size:.8rem;line-height:1.45}
+.ins-plans li.ins-plan-more{grid-column:1/-1;justify-content:center;padding:16px 20px}
+.ins-plans li.ins-plan-more:hover{box-shadow:none;transform:none}
+.ins-plans li.ins-plan-more b{font:500 1.2rem/1.25 'Platypi',Georgia,serif;letter-spacing:-.02em;color:var(--ib)}
+
+.ins-art-note{margin-top:24px;padding:clamp(20px,3vw,28px);background:var(--in);border:1px solid var(--il);border-radius:6px}
+.ins-art-note p{margin:0 0 16px;color:var(--ik)}
+.ins-art-links{display:flex;flex-wrap:wrap;gap:12px 28px}
+.ins-art-links .ins-more{text-decoration:none}
+.ins-art-links .ins-more svg{width:18px;height:18px}
+.ins-art-links a:hover svg{transform:translateX(4px)}
+
+.ins-article .ins-recent{position:sticky;top:104px}
+.ins-article .ins-recent a.ins-recent-all{display:inline-flex;gap:8px;align-items:center;width:100%;padding:14px 0 0;color:var(--ib);font-weight:700;font-size:.85rem}
+.ins-article .ins-recent a.ins-recent-all svg{width:18px;height:18px;transition:transform .25s}
+.ins-article .ins-recent a.ins-recent-all:hover svg{transform:translateX(4px)}
+.ins-article .ins-recent a.ins-recent-all:hover{color:var(--ib)}
+
+/* Event article */
+.ins-soon{display:inline-flex;align-items:center;min-height:34px;margin-bottom:18px;padding:0 16px;background:var(--ib);color:#fff;border-radius:50px;font-size:.78rem;font-weight:800;letter-spacing:.06em}
+.ins-checks{list-style:none;margin:0 0 26px;padding:0;border-top:1px solid var(--il)}
+.ins-checks li{display:flex;gap:16px;align-items:flex-start;padding:16px 0;border-bottom:1px solid var(--il);color:var(--ik);font-size:1.05rem;line-height:1.5}
+.ins-checks svg{flex:none;width:30px;height:30px;padding:6px;border:1px solid var(--il);border-radius:50%;background:#fff;color:var(--ib);box-sizing:border-box}
+.ins-event{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:clamp(32px,5vw,48px)}
+.ins-event>div{display:flex;flex-direction:column;align-items:flex-start;gap:6px;padding:24px;background:#fff;border:1px solid var(--il);border-radius:6px}
+.ins-event-icon{display:grid;place-items:center;width:44px;height:44px;margin-bottom:10px;border-radius:50%;background:var(--in);color:var(--ib)}
+.ins-event-icon svg{width:22px;height:22px}
+.ins-event h3{font-size:1.25rem}
+.ins-event p{margin:0 0 8px;color:var(--im);font-size:1rem;line-height:1.65}
+.ins-event .ins-more{margin-top:auto;text-decoration:none}
+@media(max-width:720px){.ins-event{grid-template-columns:1fr}}
+
+/* Preventive screenings article: one row per age group, group name on the left and its screenings on the right. */
+.ins-ages{border-top:1px solid var(--il)}
+.ins-age{display:grid;grid-template-columns:200px minmax(0,1fr);gap:clamp(16px,3vw,40px);padding:28px 0;border-bottom:1px solid var(--il)}
+.ins-age h3{font-size:1.3rem;line-height:1.25;color:var(--ib)}
+.ins-age ul{list-style:none;margin:0;padding:0;display:grid;gap:18px}
+.ins-age li{display:flex;flex-direction:column;gap:3px}
+.ins-age b{font-size:1rem;font-weight:700;color:var(--ik);line-height:1.4}
+.ins-age span{color:var(--im);font-size:.98rem;line-height:1.6}
+.ins-featured-copy .ins-more{margin-top:6px;text-decoration:none}
+@media(max-width:720px){.ins-age{grid-template-columns:1fr;gap:14px;padding:22px 0}}
+
+@media(max-width:1000px){.ins-art-layout{grid-template-columns:1fr}.ins-article .ins-recent{position:static;border-left:0;padding-left:0}}
+@media(max-width:720px){.ins-plans{grid-template-columns:1fr 1fr;gap:10px}.ins-plans li{padding:16px}.ins-plan-logo{height:40px}.ins-plan-logo img{max-width:100px;max-height:36px}.ins-art-body p{font-size:1rem}}
+@media(max-width:380px){.ins-plans{grid-template-columns:1fr}}

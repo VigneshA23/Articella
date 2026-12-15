@@ -1,1 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="16" fill="#0a315e"/><path d="M18 42c1-12 7-21 17-21 9 0 15 7 15 18v3" fill="none" stroke="#a2dce6" stroke-width="5" stroke-linecap="round"/><text x="17" y="47" fill="white" font-family="Georgia,serif" font-size="40">a</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Articella">
+  <rect width="64" height="64" rx="14" fill="#00008B"/>
+  <path d="M32 15 L18 49 M32 15 L46 49 M23.5 40 H40.5" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

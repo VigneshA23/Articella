@@ -34,7 +34,19 @@
       lead: 'A nurse practitioner with experience spanning hospital and critical care settings and an interest in wellness.',
       areas: ['Patient education', 'Wellness support'],
       facts: [['Experience', 'Nearly 10 years'], ['Background', 'Hospital · Critical care · Wellness']],
-      more: ['Master’s degree from the University of Texas at Arlington. Experience in hospital, critical care and aesthetic settings.', 'Visit types and scheduling availability are confirmed with the practice.'] }
+      more: ['Master’s degree from the University of Texas at Arlington. Experience in hospital, critical care and aesthetic settings.', 'Visit types and scheduling availability are confirmed with the practice.'] },
+    { id: 'doctor-chaitanya-ravi', img: 'assets/placeholder-portrait.svg', pos: '50% 25%', name: 'Dr. Chaitanya Ravi', cred: 'MD', title: 'Physician',
+      blurb: 'Profile coming soon',
+      lead: 'A full profile for Dr. Chaitanya Ravi will be added here. This is a placeholder for now.',
+      areas: ['To be confirmed'],
+      facts: [['Profile', 'Coming soon'], ['Details', 'Confirmed with the practice']],
+      more: ['Background, credentials and areas of focus will be added here before launch.'] },
+    { id: 'nurse-practitioner-nivi', img: 'assets/placeholder-portrait.svg', pos: '50% 25%', name: 'Nivi', cred: 'NP', title: 'Nurse Practitioner',
+      blurb: 'Profile coming soon',
+      lead: 'A full profile for Nivi, nurse practitioner, will be added here. This is a placeholder for now.',
+      areas: ['To be confirmed'],
+      facts: [['Profile', 'Coming soon'], ['Details', 'Confirmed with the practice']],
+      more: ['Background and areas of focus will be added here before launch.'] }
   ];
 
   const card = (p, i) => `<li class="pv-card" role="group" aria-roledescription="slide"><button type="button" data-pv-open="${i}" aria-haspopup="dialog" aria-label="View profile: ${p.name}">
@@ -56,7 +68,7 @@
       ${pattern()}${pattern().replace("class=\"pv-pattern\"","class=\"pv-pattern pv-pattern--l\"")}
     </section>
     <section class="pv-gallery" id="pv-gallery" aria-labelledby="pv-gallery-h" tabindex="-1">
-      <div class="pv-gallery-head" data-reveal><div><span class="demo-kicker">MEET OUR CARE TEAM</span><h2 id="pv-gallery-h">A closer look at your clinicians.</h2></div>
+      <div class="pv-gallery-head" data-reveal><div><span class="demo-kicker">OUR CLINICIANS</span><h2 id="pv-gallery-h">MEET OUR CARE TEAM</h2></div>
         <div class="pv-ctrl"><span class="pv-count" aria-live="polite"></span><button type="button" class="pv-nav" data-pv-dir="-1" aria-label="Previous clinicians">${svg('prev')}</button><button type="button" class="pv-nav" data-pv-dir="1" aria-label="Next clinicians">${svg('next')}</button></div></div>
       <ul class="pv-track" aria-roledescription="carousel" aria-label="Articella clinicians" tabindex="0">${team.map(card).join('')}</ul>
     </section>
